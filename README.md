@@ -1,16 +1,64 @@
-## Hi there 👋
+# Hi, I'm Pavithan 👋
 
-<!--
-**pavi3alnx/pavi3alnx** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### IT Undergraduate | Aspiring Software Engineer
 
-Here are some ideas to get you started:
+I'm an Information Technology undergraduate at the University of Moratuwa, Sri Lanka, passionate about software engineering and building practical software solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+
+- 🎓 IT Undergraduate at the University of Moratuwa.
+- 💻 Interested in Software Engineering and Full-Stack Development.
+- 🌱 Continuously learning programming, software design and development.
+- 🔭 Working on practical software projects.
+- 🎯 Looking for Software Engineering Internship opportunities.
+
+## Technical Skills
+
+**Programming Languages**
+- Java
+- JavaScript
+- TypeScript
+
+**Backend Development**
+- Node.js
+
+**Database**
+- PostgreSQL
+
+**ORM**
+- Prisma
+
+**Tools**
+- Git
+- GitHub
+- VS Code
+
+## Featured Projects
+
+### AegisCore
+Role-Based Approvals and Audit Service.
+
+### FixFlow
+Campus Maintenance Management System.
+
+### NetSync
+Java Network Communication System.
+
+### SeraniAI
+AI-related software project.
+
+## Education
+
+**University of Moratuwa, Sri Lanka**
+
+Undergraduate – Information Technology
+
+## Connect With Me
+
+- GitHub: https://github.com/pavi3alnx
+- Portfolio: https://pavithan-portfolio.vercel.app
+- LinkedIn: [Your LinkedIn Profile URL]
+
+---
+
+*Always learning, building and improving.*
