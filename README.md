@@ -57,7 +57,7 @@ Undergraduate – Information Technology
 
 - GitHub: https://github.com/pavi3alnx
 - Portfolio: https://pavithan-portfolio.vercel.app
-- LinkedIn: [Your LinkedIn Profile URL]
+- LinkedIn: https://www.linkedin.com/in/pavithan-pushpanesan-148b48357/
 
 ---
 
